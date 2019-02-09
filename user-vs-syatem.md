@@ -1,4 +1,4 @@
-USER VS SYSTEM BEHAVIOR
+# USER VS SYSTEM BEHAVIOR
 
 
 SL NO|USER INTERACTION|SYSTEM BEHAVIOR
@@ -13,11 +13,10 @@ SL NO|USER INTERACTION|SYSTEM BEHAVIOR
 |||*Rotate the ball
 |||*Drop the ball downwards
 4.| Holder(catcher)|* Accept the ball
-|||*Sense the ball
 |||*Store the ball
 |||*Display points(after the match)
 |||*Notify player
-|||*Display:--Better Luck Next Time
+|||*Display(if lost):--Better Luck Next Time
 
 
 
