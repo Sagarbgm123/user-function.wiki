@@ -18,6 +18,6 @@ SL NO|USER INTERACTION|SYSTEM BEHAVIOR
 |||*Notify player
 |||*Display(if lost):--Better Luck Next Time
 
-
+![](https://user-images.githubusercontent.com/46956620/52696271-9e5bea80-2f94-11e9-9b6c-1fda75895a3e.PNG)
 
 
